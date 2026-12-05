@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T20:50:45.064103+00:00",
+  "count": 14,
+  "repositories": [
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31860,
+      "stars_today": 513,
+      "forks": 2702
+    },
+    {
+      "owner": "jundot",
+      "name": "omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24425,
+      "stars_today": 75,
+      "forks": 2345
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81138,
+      "stars_today": 175,
+      "forks": 7663
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340381,
+      "stars_today": 1117,
+      "forks": 28872
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91270,
+      "stars_today": 309,
+      "forks": 39648
+    },
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 51874,
+      "stars_today": 787,
+      "forks": 5996
+    },
+    {
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137576,
+      "stars_today": 169,
+      "forks": 26650
+    },
+    {
+      "owner": "cursor",
+      "name": "plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21871,
+      "stars_today": 276,
+      "forks": 2743
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 18077,
+      "stars_today": 969,
+      "forks": 1322
+    },
+    {
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 77152,
+      "stars_today": 388,
+      "forks": 12070
+    },
+    {
+      "owner": "figma",
+      "name": "mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2363,
+      "stars_today": 36,
+      "forks": 288
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60933,
+      "stars_today": 346,
+      "forks": 5028
+    },
+    {
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars": 134617,
+      "stars_today": 1682,
+      "forks": 14807
+    },
+    {
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3219,
+      "stars_today": 156,
+      "forks": 7339
+    }
+  ]
+}
