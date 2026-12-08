@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T02:31:30.722476+00:00",
+  "count": 16,
+  "repositories": [
+    {
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 8947,
+      "stars_today": 1293,
+      "forks": 829
+    },
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 56366,
+      "stars_today": 2852,
+      "forks": 6534
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92084,
+      "stars_today": 573,
+      "forks": 39854
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 20702,
+      "stars_today": 1306,
+      "forks": 1606
+    },
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33115,
+      "stars_today": 582,
+      "forks": 2921
+    },
+    {
+      "owner": "jesdga95",
+      "name": "basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4073,
+      "stars_today": 523,
+      "forks": 786
+    },
+    {
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 11902,
+      "stars_today": 1026,
+      "forks": 953
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 82153,
+      "stars_today": 483,
+      "forks": 7862
+    },
+    {
+      "owner": "jundot",
+      "name": "omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25033,
+      "stars_today": 305,
+      "forks": 2550
+    },
+    {
+      "owner": "lukasz-madon",
+      "name": "awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+      "language": "",
+      "stars": 54396,
+      "stars_today": 1780,
+      "forks": 5264
+    },
+    {
+      "owner": "flectar",
+      "name": "mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars": 3095,
+      "stars_today": 270,
+      "forks": 250
+    },
+    {
+      "owner": "jackwener",
+      "name": "OpenCLI",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "language": "JavaScript",
+      "stars": 32259,
+      "stars_today": 124,
+      "forks": 3204
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61808,
+      "stars_today": 432,
+      "forks": 5201
+    },
+    {
+      "owner": "avelino",
+      "name": "awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "stars": 198240,
+      "stars_today": 219,
+      "forks": 13884
+    },
+    {
+      "owner": "tt-a1i",
+      "name": "archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 105565,
+      "stars_today": 712,
+      "forks": 7268
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 8596,
+      "stars_today": 684,
+      "forks": 1725
+    }
+  ]
+}
