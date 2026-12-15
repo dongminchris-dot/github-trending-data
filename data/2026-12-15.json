@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T10:16:57.591442+00:00",
+  "count": 13,
+  "repositories": [
+    {
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 105554,
+      "stars_today": 1514,
+      "forks": 10009
+    },
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 40745,
+      "stars_today": 1527,
+      "forks": 2694
+    },
+    {
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 5239,
+      "stars_today": 768,
+      "forks": 713
+    },
+    {
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 13383,
+      "stars_today": 85,
+      "forks": 2528
+    },
+    {
+      "owner": "openai",
+      "name": "skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars": 30098,
+      "stars_today": 95,
+      "forks": 2242
+    },
+    {
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 80301,
+      "stars_today": 496,
+      "forks": 12464
+    },
+    {
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 16334,
+      "stars_today": 3377,
+      "forks": 1912
+    },
+    {
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 40990,
+      "stars_today": 547,
+      "forks": 2949
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 54340,
+      "stars_today": 673,
+      "forks": 6650
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272534,
+      "stars_today": 671,
+      "forks": 62488
+    },
+    {
+      "owner": "qbittorrent",
+      "name": "qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars": 42728,
+      "stars_today": 45,
+      "forks": 5167
+    },
+    {
+      "owner": "openai",
+      "name": "openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars": 78303,
+      "stars_today": 61,
+      "forks": 13261
+    },
+    {
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars": 158102,
+      "stars_today": 174,
+      "forks": 14530
+    }
+  ]
+}
