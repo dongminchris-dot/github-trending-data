@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T18:00:59.591742+00:00",
+  "count": 11,
+  "repositories": [
+    {
+      "owner": "openai",
+      "name": "plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11019,
+      "stars_today": 1238,
+      "forks": 1324
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 350607,
+      "stars_today": 1341,
+      "forks": 29725
+    },
+    {
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72242,
+      "stars_today": 1270,
+      "forks": 7087
+    },
+    {
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 5828,
+      "stars_today": 242,
+      "forks": 635
+    },
+    {
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2983,
+      "stars_today": 669,
+      "forks": 321
+    },
+    {
+      "owner": "gofiber",
+      "name": "fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40905,
+      "stars_today": 388,
+      "forks": 2248
+    },
+    {
+      "owner": "commaai",
+      "name": "openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65149,
+      "stars_today": 264,
+      "forks": 11565
+    },
+    {
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40742,
+      "stars_today": 366,
+      "forks": 1078
+    },
+    {
+      "owner": "Zaneris",
+      "name": "passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2106,
+      "stars_today": 388,
+      "forks": 148
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 18893,
+      "stars_today": 1432,
+      "forks": 3220
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339633,
+      "stars_today": 576,
+      "forks": 30243
+    }
+  ]
+}
