@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T17:28:45.597275+00:00",
+  "count": 14,
+  "repositories": [
+    {
+      "owner": "google",
+      "name": "GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 3842,
+      "stars_today": 1241,
+      "forks": 359
+    },
+    {
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": 685,
+      "stars_today": 326,
+      "forks": 302
+    },
+    {
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 6432,
+      "stars_today": 1368,
+      "forks": 424
+    },
+    {
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": 23220,
+      "stars_today": 91,
+      "forks": 2058
+    },
+    {
+      "owner": "1jehuang",
+      "name": "jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 22948,
+      "stars_today": 180,
+      "forks": 2713
+    },
+    {
+      "owner": "antirez",
+      "name": "ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": 24991,
+      "stars_today": 202,
+      "forks": 2457
+    },
+    {
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 52590,
+      "stars_today": 613,
+      "forks": 7636
+    },
+    {
+      "owner": "google-research",
+      "name": "harness2",
+      "description": "",
+      "language": "Python",
+      "stars": 30716,
+      "stars_today": 357,
+      "forks": 3062
+    },
+    {
+      "owner": "SnailSploit",
+      "name": "Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "stars": 12821,
+      "stars_today": 191,
+      "forks": 1836
+    },
+    {
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 11505,
+      "stars_today": 532,
+      "forks": 920
+    },
+    {
+      "owner": "immich-app",
+      "name": "immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 122776,
+      "stars_today": 684,
+      "forks": 7975
+    },
+    {
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 2640,
+      "stars_today": 512,
+      "forks": 502
+    },
+    {
+      "owner": "ZigZagBoi1",
+      "name": "V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "language": "Assembly",
+      "stars": 891,
+      "stars_today": 42,
+      "forks": 175
+    },
+    {
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars": 131066,
+      "stars_today": 656,
+      "forks": 14783
+    }
+  ]
+}
