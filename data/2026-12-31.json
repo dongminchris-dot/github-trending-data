@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T20:09:25.756593+00:00",
+  "count": 11,
+  "repositories": [
+    {
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 15833,
+      "stars_today": 1251,
+      "forks": 1285
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 363474,
+      "stars_today": 1482,
+      "forks": 30735
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 55924,
+      "stars_today": 178,
+      "forks": 6604
+    },
+    {
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 90454,
+      "stars_today": 971,
+      "forks": 7267
+    },
+    {
+      "owner": "soxoj",
+      "name": "maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 42830,
+      "stars_today": 134,
+      "forks": 3571
+    },
+    {
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 227238,
+      "stars_today": 1192,
+      "forks": 11846
+    },
+    {
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9378,
+      "stars_today": 430,
+      "forks": 681
+    },
+    {
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8706,
+      "stars_today": 22,
+      "forks": 594
+    },
+    {
+      "owner": "bytedance",
+      "name": "deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars": 88194,
+      "stars_today": 403,
+      "forks": 12639
+    },
+    {
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 7585,
+      "stars_today": 1777,
+      "forks": 542
+    },
+    {
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 27986,
+      "stars_today": 208,
+      "forks": 2201
+    }
+  ]
+}
